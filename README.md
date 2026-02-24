@@ -1,0 +1,1 @@
+This repository contains all the files and code that was used in the paper "Quality Check of Produced Texts from Language Models". Inside the file "lstm" there are 3 main folders, generation0, generation1 and generation2, all depecting the process and code that was used in the paper.
